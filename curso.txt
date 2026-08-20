@@ -1,1 +1,3 @@
 Hola soy jireth salazar y estoy siguiendo los pasos de el Curso de vim
+
+estoy siguiendo el paso a paso del video asi que agregare un commit de la rama que cree como jirethsalazat y ademas renombre como natalia
